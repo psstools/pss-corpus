@@ -1,8 +1,8 @@
 {
   "schema": "pss-corpus/model/1.0",
   "id": "mem.handle.escape.001",
-  "rev": 1,
-  "title": "A claim whose handle is stored in a buffer stays live after its action ends",
+  "rev": 2,
+  "title": "A claim whose handle is stored in a buffer stays live until the action that inputs the buffer ends",
   "level": "L3",
   "lrm": [
     "24.8.5",
@@ -46,6 +46,12 @@
       "component": "pss_top",
       "fields": {}
     },
+    "pss_top::Use": {
+      "kind": "action",
+      "atomic": true,
+      "component": "pss_top",
+      "fields": {}
+    },
     "pss_top::Chk": {
       "kind": "action",
       "atomic": true,
@@ -74,6 +80,7 @@
         "seq": [
           {"do": "pss_top::Prod", "label": "p"},
           {"do": "pss_top::A", "label": "a"},
+          {"do": "pss_top::Use", "label": "u"},
           {"do": "pss_top::Chk", "label": "k"}
         ]
       }
