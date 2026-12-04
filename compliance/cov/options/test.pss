@@ -15,7 +15,7 @@ component pss_top {
     exec body { message(NONE, "@@PSS-TRACE act pss_top::A a=%u", a); }
     cg_t ct(a) with { option.weight = 3; option.goal = 50; };
     covergroup {
-      option.per_instance = true;
+      option.comment = "inline";
       cp_a: coverpoint a { option.at_least = 2; bins lo = [0..1]; bins hi = [2..3]; }
     } cs;
   }
