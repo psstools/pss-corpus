@@ -1,5 +1,7 @@
 # pss-corpus
 
+**Documentation: <https://psstools.github.io/pss-corpus/>**
+
 A shared corpus of PSS source files, used as test input by several projects.
 
 `curated/` is data: there is nothing to build and nothing to install to use it.

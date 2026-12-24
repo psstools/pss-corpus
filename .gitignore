@@ -27,3 +27,6 @@ Thumbs.db
 # Python bytecode, in case a helper script is ever added here
 __pycache__/
 *.py[cod]
+
+# The built documentation site. Anchored, so it can never match a bucket.
+/docs/_build/
